@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}About · Alex Ho{% endblock %}
+
+{% block content %}
+  <h1>Experience</h1>
+  <ul>
+    {% for job in experience %}
+      <li>{{ job.period }}: <strong>{{ job.role }}</strong>, {{ job.org }}</li>
+    {% endfor %}
+  </ul>
+{% endblock %}
+
+{% block content %}
+  <h1>Education</h1>
+  <ul>
+    {% for edu in education %}
+      <li>{{ edu.period }}: <strong>{{ edu.degree }}</strong>, {{ edu.school }}</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

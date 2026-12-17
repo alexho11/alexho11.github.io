@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <img class="avatar" src="{{ url_for('static', filename='images/avatar.jpg') }}" alt="Photo of Alex Ho">
+  <h1>Hi, I'm {{ name }}</h1>
+  <p>{{ role }} in {{ city }}.</p>
+{% endblock %}
