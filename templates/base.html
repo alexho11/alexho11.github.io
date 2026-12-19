@@ -6,12 +6,15 @@
   <title>{% block title %}Alex Ho{% endblock %}</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
   <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
+  {% block head %}{% endblock %}
 </head>
 <body>
   <header>
     <nav>
       <a href="{{ url_for('index') }}">Home</a>
       <a href="{{ url_for('about') }}">About</a>
+      <a href="{{ url_for('thesis') }}">Thesis</a>
+      <a href="{{ url_for('blog') }}">Blog</a>
     </nav>
   </header>
 

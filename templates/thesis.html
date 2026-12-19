@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Thesis · Alex Ho{% endblock %}
+
+{% block content %}
+  {% set pdf_url = url_for('static', filename=thesis.pdf) %}
+
+  <p class="muted">{{ thesis.type }} · {{ thesis.institution }} · {{ thesis.year }}</p>
+  <h1>{{ thesis.title }}</h1>
+  <p>{{ thesis.abstract }}</p>
+
+  <a class="btn" href="{{ pdf_url }}" target="_blank" rel="noopener">Open PDF</a>
+
+  <iframe class="pdf" src="{{ pdf_url }}" title="{{ thesis.title }}"></iframe>
+{% endblock %}

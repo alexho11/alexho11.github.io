@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}Blog · Alex Ho{% endblock %}
+
+{% block content %}
+  <h1>Blog</h1>
+  {% for p in posts %}
+    <article class="post-item">
+      <h2><a href="{{ url_for('post', slug=p.slug) }}">{{ p.title }}</a></h2>
+      <p class="muted">{{ p.date.strftime("%d %B %Y") }}</p>
+      <p>{{ p.excerpt }}</p>
+    </article>
+  {% else %}
+    <p>No posts yet.</p>
+  {% endfor %}
+{% endblock %}
